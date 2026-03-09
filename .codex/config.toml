@@ -1,0 +1,19 @@
+# 10X Vibe Marketer — Codex Configuration
+# Auto-generated. Source of truth: .claude/
+
+[project]
+model = "o4-mini"
+project_doc_max_bytes = 32768
+project_doc_fallback_filenames = ["CLAUDE.md"]
+
+[permissions]
+read = "allow"
+write = "allow"
+bash = "allow"
+web_search = "allow"
+web_fetch = "allow"
+
+# MCP servers (uncomment and configure as needed)
+# [mcp_servers.marketing-db]
+# command = "npx"
+# args = ["-y", "@anthropic/mcp-postgres", "postgresql://localhost:5432/marketing"]

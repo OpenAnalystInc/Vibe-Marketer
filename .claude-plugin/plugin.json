@@ -1,0 +1,86 @@
+{
+  "name": "10x-vibe-marketer",
+  "description": "Autonomous AI Marketing Agency — 13 specialist agents, dynamic swarm orchestration, 21 slash commands, campaign templates, quality evaluation, TLDraw SDK canvas visualization, activity tracking, and Mega CLI integration. Developed by 10x.in",
+  "version": "2.0.0",
+  "author": {
+    "name": "10x.in",
+    "url": "https://10x.in"
+  },
+  "homepage": "https://10x.in",
+  "license": "MIT",
+  "skills": [
+    "10x-orchestrator",
+    "10x-campaigns",
+    "10x-visualizer",
+    "10x-setup"
+  ],
+  "commands": [
+    "campaign",
+    "audit",
+    "report",
+    "setup",
+    "seo",
+    "content",
+    "social",
+    "email",
+    "ads",
+    "brand",
+    "funnel",
+    "outreach",
+    "research",
+    "strategy",
+    "community",
+    "copy",
+    "track",
+    "visualize",
+    "status",
+    "mega",
+    "help-10x"
+  ],
+  "agents": [
+    "seo-specialist",
+    "copywriter",
+    "content-strategist",
+    "social-media-manager",
+    "email-marketer",
+    "outreach-pr-specialist",
+    "research-analyst",
+    "strategy-planner",
+    "paid-ads-specialist",
+    "brand-creative-director",
+    "funnel-cro-specialist",
+    "community-manager",
+    "quality-judge"
+  ],
+  "hooks": [
+    "post-task-completion"
+  ],
+  "capabilities": {
+    "web_search": true,
+    "web_fetch": true,
+    "file_operations": true,
+    "bash_execution": true,
+    "mcp_integration": true,
+    "task_management": true,
+    "sub_agent_spawning": true,
+    "agent_teams": true,
+    "activity_tracking": true,
+    "tldraw_canvas": true,
+    "mega_cli": true
+  },
+  "platforms": ["win32", "darwin", "linux"],
+  "requirements": {
+    "claude_code_version": ">=2.0.0",
+    "node_version": ">=18.0.0",
+    "local_dependencies": {
+      "tldraw": "^3.0.0",
+      "@tldraw/tldraw": "^3.0.0",
+      "@kitschpatrol/tldraw-cli": "^5.0.0"
+    },
+    "optional_external_tools": {
+      "mega_cli": "megacmd",
+      "tmux": "tmux (for agent teams on Mac/Linux)"
+    },
+    "optional_mcp_servers": "_ANY_MCP_SERVER_ — orchestrator auto-discovers all MCP servers from .mcp.json and routes to relevant agents. Database, CMS, analytics, social, email, CRM, design, AI, file storage, or custom APIs."
+  }
+}
